@@ -379,7 +379,14 @@ html.nobar .mobile-bar{display:none!important}
 @media (min-width:980px){
   .works{grid-template-columns:repeat(3,1fr);gap:18px}
   /* لو آخر صف فيه كارت واحد بس، خليه في النص */
-  .works:not(.videos) > .work-card:last-child:nth-child(3n+1){grid-column:2}
+  .works:not(.videos):not(.logos) > .work-card:last-child:nth-child(3n+1){grid-column:2}
+}
+
+/* ---------- لوجوهات وهويات بصرية (صور عريضة 16:9) ---------- */
+.works.logos{grid-template-columns:1fr;gap:12px}
+.works.logos .work-card img{aspect-ratio:16/9;object-fit:contain;background:#fff}
+@media (min-width:640px){
+  .works.logos{grid-template-columns:repeat(2,1fr);gap:14px}
 }
 
 /* ---------- فيديوهات البورتفوليو ---------- */

@@ -23,7 +23,7 @@ HTML/CSS/JS بس، من غير أي مكتبات خارجية، وجاهز لل�
 1. **الاسم والأرقام:** افتح `index.html` وابحث عن `01099858642` و`01017174213` و`المهندس للخدمات الرقمية` وبدّلهم. غيّر كمان `<title>` و`description` ووسوم `og:` و`twitter:` و`canonical`.
 2. **اللينك:** بدّل `https://elmohandes-insulation.github.io/mohandes-digital-site/` في `index.html` و`sitemap.xml` و`robots.txt` بلينك الموقع الجديد.
 3. **الألوان:** من `styles.css` أول الملف تحت `:root` — `--navy-800` و`--gold` وغيره.
-4. **الصور:** حط صورك في `assets/img/` بنفس الأسماء (`design-1..13.jpg` مقاس 4:5) أو غيّر الأسماء في `index.html`. واعمل `og-image.jpg` جديدة بمقاس 1200×630.
+4. **الصور:** حط صورك في `assets/img/` بنفس الأسماء (`design-1..13.jpg` مقاس 4:5 و`design-14..17.jpg` مقاس 16:9) أو غيّر الأسماء في `index.html`. واعمل `og-image.jpg` جديدة بمقاس 1200×630.
 5. **الخدمات:** كل خدمة `<article class="card">` — انسخ واحدة أو امسح واحدة.
 6. **JSON-LD:** تحت `<script type="application/ld+json">` — عدّل `name` و`telephone` و`areaServed` لو النشاط مختلف.
 
