@@ -378,4 +378,24 @@ html.nobar .mobile-bar{display:none!important}
 }
 @media (min-width:980px){
   .works{grid-template-columns:repeat(3,1fr);gap:18px}
+  /* لو آخر صف فيه كارت واحد بس، خليه في النص */
+  .works:not(.videos) > .work-card:last-child:nth-child(3n+1){grid-column:2}
+}
+
+/* ---------- فيديوهات البورتفوليو ---------- */
+.subhead{margin:34px 0 14px;font-size:19px;color:var(--navy-800)}
+.works.videos{grid-template-columns:repeat(2,1fr);gap:12px}
+.work-video{padding:10px;display:flex;flex-direction:column}
+.work-video video{
+  width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:12px;
+  background:#061520;display:block;
+}
+.work-video.tall video{object-fit:contain}
+.work-video figcaption{border-top:0;padding:10px 4px 4px;text-align:center;font-size:12.5px;line-height:1.4}
+@media (min-width:640px){
+  .works.videos{grid-template-columns:repeat(3,1fr);gap:14px}
+}
+@media (min-width:980px){
+  .works.videos{grid-template-columns:repeat(5,1fr);gap:14px}
+  .work-video figcaption{font-size:12px}
 }
