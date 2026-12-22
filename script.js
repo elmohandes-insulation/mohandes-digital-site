@@ -26,7 +26,7 @@
   }
   if (reduce || staticMode || !('IntersectionObserver' in window)) return;
 
-  var items = document.querySelectorAll('.card, .why-item, .shot, .section-head');
+  var items = document.querySelectorAll('.card, .work-card, .why-item, .section-head');
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (entry) {
       if (entry.isIntersecting) {
