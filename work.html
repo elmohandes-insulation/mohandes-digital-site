@@ -27,7 +27,10 @@
 <link rel="stylesheet" href="styles.css">
 <style>
 /* كارت الموقع في صفحة الأعمال */
+.site-cards{display:grid;gap:18px}
 .site-card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow-md);max-width:720px}
+.site-cards .site-card{max-width:none}
+@media (min-width:900px){.site-cards{grid-template-columns:repeat(2,1fr);gap:20px;align-items:start}}
 .site-card-shot{display:block;background:var(--navy-900);border-bottom:1px solid var(--line)}
 .site-card-shot img{width:100%;height:auto;display:block}
 .site-card-body{padding:20px}
@@ -93,6 +96,7 @@
         <p class="section-sub">دي مش تصاميم على ورق — دي مواقع كاملة على لينك شغال، تقدر تفتحها من الموبايل حالًا.</p>
       </header>
 
+      <div class="site-cards">
       <article class="site-card">
         <a class="site-card-shot" href="https://elmohandes-insulation.github.io/mohandes-insulation-site/" target="_blank" rel="noopener" aria-label="افتح موقع شركة المهندس للعوازل">
           <img src="assets/img/site-insulation.jpg" alt="سكرين شوت من موقع شركة المهندس للعوازل — الصفحة الرئيسية" loading="lazy" width="1280" height="860">
@@ -106,6 +110,21 @@
           </div>
         </div>
       </article>
+
+      <article class="site-card">
+        <a class="site-card-shot" href="https://elmohandes-insulation.github.io/rewaq-store/" target="_blank" rel="noopener" aria-label="افتح متجر رِواق التجريبي">
+          <img src="assets/img/site-rewaq.jpg" alt="سكرين شوت من متجر رِواق — الصفحة الرئيسية" loading="lazy" width="1280" height="860">
+        </a>
+        <div class="site-card-body">
+          <h3>متجر رِواق — نموذج متجر إلكتروني</h3>
+          <p>متجر كامل بسلة شراء: المنتجات والأسعار، صفحة لكل منتج، والسلة بتحسب الإجمالي والشحن، والطلب بيوصل على واتساب برسالة فيها كل الأصناف.</p>
+          <div class="site-card-actions">
+            <a class="btn btn-primary" href="https://elmohandes-insulation.github.io/rewaq-store/" target="_blank" rel="noopener">افتح الموقع</a>
+            <a class="btn btn-outline" href="services.html#s1">تفاصيل خدمة المواقع</a>
+          </div>
+        </div>
+      </article>
+      </div>
     </div>
   </section>
 
