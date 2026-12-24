@@ -28,18 +28,18 @@
 <style>
 /* كارت الموقع في صفحة الأعمال */
 .site-cards{display:grid;gap:18px}
-.site-card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow-md);max-width:720px}
+.site-card{background:var(--vyro-surface);border:1px solid var(--vyro-line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow-md);max-width:720px}
 .site-cards .site-card{max-width:none}
 @media (min-width:900px){.site-cards{grid-template-columns:repeat(2,1fr);gap:20px;align-items:start}}
-.site-card-shot{display:block;background:var(--navy-900);border-bottom:1px solid var(--line)}
+.site-card-shot{display:block;background:#0B0B0B;border-bottom:1px solid var(--vyro-line)}
 .site-card-shot img{width:100%;height:auto;display:block}
 .site-card-body{padding:20px}
-.site-card-body h3{font-size:19px;color:var(--navy-800);margin-bottom:6px}
-.site-card-body p{color:var(--muted);font-size:15px}
+.site-card-body h3{font-size:19px;color:#fff;margin-bottom:6px}
+.site-card-body p{color:var(--vyro-muted);font-size:15px}
 .site-card-actions{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px}
 .site-card-actions .btn{padding:11px 18px;font-size:15px}
-.btn-outline{background:#fff;color:var(--navy-800);border-color:var(--line)}
-.btn-outline:hover{border-color:var(--gold);background:#FFFBF2}
+.btn-outline{background:transparent;color:#fff;border-color:#2E2E2E}
+.btn-outline:hover{border-color:var(--vyro-lime);background:rgba(155,224,24,.08);color:var(--vyro-lime)}
 </style>
 </head>
 <body>
