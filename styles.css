@@ -526,3 +526,152 @@ html.nobar .mobile-bar{display:none!important}
 .site-card-actions .btn{padding:11px 18px;font-size:15px}
 .btn-outline{background:#fff;color:var(--navy-800);border-color:var(--line)}
 .btn-outline:hover{border-color:var(--gold);background:#FFFBF2}
+
+/* ===========================================================
+   VYRO — وكالة تسويق إبداعية
+   الهوية الجديدة: أسود عميق + أخضر ليموني + مساحات واسعة
+   =========================================================== */
+:root{
+  --vyro-bg:#0B0B0B; --vyro-bg2:#0E0E0E; --vyro-surface:#121212;
+  --vyro-surface2:#171717; --vyro-line:#242424;
+  --vyro-lime:#9BE018; --vyro-lime-hi:#ADEF2C;
+  --vyro-text:#F4F4F4; --vyro-muted:#A3A3A3;
+
+  --navy-900:#0B0B0B; --navy-800:#FFFFFF; --navy-700:#D9D9D9;
+  --gold:#9BE018; --gold-dark:#9BE018;
+  --sand:#0E0E0E; --paper:#0B0B0B; --ink:#EDEDED; --muted:#A3A3A3; --line:#242424;
+  --shadow-sm:0 1px 0 rgba(255,255,255,.03);
+  --shadow-md:0 26px 60px rgba(0,0,0,.45);
+}
+body{background:var(--vyro-bg);color:var(--vyro-text);line-height:1.9}
+::selection{background:var(--vyro-lime);color:#0B0B0B}
+h1,h2,h3{font-weight:900}
+.skip{background:var(--vyro-lime);color:#0B0B0B}
+
+/* ---------- header ---------- */
+.site-header{background:rgba(11,11,11,.88);border-bottom:1px solid var(--vyro-line)}
+.brand-mark{width:38px;height:38px;border-radius:10px;background:rgba(155,224,24,.10);
+  border:1px solid rgba(155,224,24,.28);color:var(--vyro-lime)}
+.brand-text strong{color:#fff;font-size:19px;letter-spacing:2.6px;font-weight:900}
+.brand-text small{color:var(--vyro-lime);font-size:11px;letter-spacing:.2px;font-weight:700;margin-top:1px}
+.nav{background:#0B0B0B;border-bottom:1px solid var(--vyro-line)}
+.nav a{color:#D9D9D9;border-bottom:1px solid var(--vyro-line)}
+.nav a.is-active{color:var(--vyro-lime)}
+.header-call{color:#fff;border-color:#2A2A2A}
+.header-call:hover{border-color:var(--vyro-lime);background:rgba(155,224,24,.08);color:var(--vyro-lime)}
+.nav-toggle{border-color:#2A2A2A;background:transparent}
+.nav-toggle span{background:#fff}
+
+/* ---------- buttons ---------- */
+.btn{border-radius:12px;font-weight:800;letter-spacing:.2px}
+.btn-primary{background:var(--vyro-lime);color:#0B0B0B;box-shadow:0 10px 28px rgba(155,224,24,.16)}
+.btn-primary:hover{background:var(--vyro-lime-hi)}
+.btn-ghost{background:rgba(255,255,255,.05);color:#fff;border-color:rgba(255,255,255,.24)}
+.btn-ghost:hover{background:rgba(155,224,24,.12);border-color:var(--vyro-lime);color:#fff}
+.btn-outline{background:transparent;color:#fff;border-color:#2E2E2E}
+.btn-outline:hover{border-color:var(--vyro-lime);background:rgba(155,224,24,.08);color:var(--vyro-lime)}
+
+/* ---------- hero ---------- */
+.hero{background:
+  radial-gradient(820px 460px at 86% -12%, rgba(155,224,24,.17), rgba(155,224,24,0) 62%),
+  #0B0B0B;border-bottom:1px solid var(--vyro-line)}
+.hero-pattern{opacity:.045}
+.eyebrow{color:var(--vyro-lime);background:rgba(155,224,24,.10);
+  border:1px solid rgba(155,224,24,.32);letter-spacing:.8px}
+.hero h1{font-size:clamp(32px,8.4vw,58px);line-height:1.2;letter-spacing:-1px}
+.hero h1 span{color:var(--vyro-lime)}
+.hero-sub{color:rgba(255,255,255,.72);font-size:16.5px;max-width:42ch;margin-top:16px}
+.hero-facts{border-top:1px solid #222}
+.hero-facts li::before{background:var(--vyro-lime)}
+.hero-facts span{color:rgba(255,255,255,.5)}
+.hero-card{background:#111;border:1px solid #242424;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.hero-card-label{color:rgba(255,255,255,.5)}
+.hero-card-phone{color:#fff}
+.hero-card-phone.alt{color:rgba(255,255,255,.7)}
+.hero-card-wa{background:var(--vyro-lime);color:#0B0B0B;font-weight:900}
+.hero-card-wa:hover{background:var(--vyro-lime-hi)}
+.hero-card-note{color:rgba(255,255,255,.5)}
+
+/* ---------- sections ---------- */
+.section{padding-block:68px}
+.section-alt{background:var(--vyro-bg2);border-block:1px solid #1B1B1B}
+.section-head{margin-bottom:34px}
+.kicker{color:var(--vyro-lime);letter-spacing:3px;font-size:11.5px;font-weight:800}
+.kicker::after{background:var(--vyro-lime);opacity:1;height:2px;width:38px;margin-top:9px}
+.section h2{color:#fff;font-size:clamp(25px,6vw,38px);letter-spacing:-.6px}
+.section-sub{color:var(--vyro-muted);font-size:16px}
+
+/* ---------- cards / services ---------- */
+.card,.svc,.why-item,.work-card,.contact-cards li,.site-card,.about-card{
+  background:var(--vyro-surface);border-color:var(--vyro-line);box-shadow:none}
+.card{border-radius:20px}
+.card:hover{border-color:rgba(155,224,24,.5);box-shadow:0 24px 50px rgba(0,0,0,.4)}
+.card-icon{background:rgba(155,224,24,.10);border-color:rgba(155,224,24,.22);color:var(--vyro-lime)}
+.card h3,.svc h3,.why-item h3,.site-card-body h3,.about-card-title,.subhead,
+.svc-examples-label,.dark-text,.contact-card-title,.work-card figcaption{color:#fff}
+.card p,.svc-desc,.why-item p,.site-card-body p,.about-p{color:var(--vyro-muted)}
+.why-num{color:var(--vyro-lime);background:rgba(155,224,24,.10)}
+.svc-badge{color:var(--vyro-lime);background:rgba(155,224,24,.10);border-color:rgba(155,224,24,.24)}
+.svc-list{border-top-color:#262626}
+.svc-list li{color:#DDD}
+.svc-list li::before{background:var(--vyro-lime)}
+.svc-example{background:var(--vyro-surface2);border-color:#262626}
+.svc-example strong{color:#fff}
+.svc-example span{color:var(--vyro-muted)}
+.svc-example:hover{border-color:var(--vyro-lime);background:#1B1B1B}
+.about-list li{color:#DDD}
+.about-list svg{color:var(--vyro-lime)}
+.work-card figcaption{background:var(--vyro-surface);border-top-color:var(--vyro-line)}
+.work-note{background:var(--vyro-surface2);border-color:#2A2A2A;color:var(--vyro-muted)}
+.work-card.missing::before{background:repeating-linear-gradient(45deg,#141414 0 10px,#101010 10px 20px)}
+.works.logos .work-card img{background:#0F0F0F}
+
+/* ---------- contact ---------- */
+.section-contact{background:#0B0B0B;border-top:1px solid #1E1E1E}
+.section-contact::after{background:radial-gradient(circle,rgba(155,224,24,.14),rgba(155,224,24,0) 68%)}
+.section-contact .section-sub{color:var(--vyro-muted)}
+.contact-ico{background:rgba(255,255,255,.05);border-color:#262626;color:var(--vyro-lime)}
+.contact-ico.dark{background:rgba(155,224,24,.10);border-color:rgba(155,224,24,.22);color:var(--vyro-lime)}
+.contact-list a{color:#fff}
+.contact-list a:hover{color:var(--vyro-lime)}
+.contact-card{background:var(--vyro-surface);border-color:var(--vyro-line)}
+.contact-card-slogan,.light-card .contact-card-slogan{color:var(--vyro-lime)}
+.contact-card-note{color:var(--vyro-muted)}
+.cc-label{color:var(--vyro-muted)}
+.cc-value{color:#fff}
+.cc-value:hover{color:var(--vyro-lime)}
+.light-card{background:var(--vyro-surface);border-color:var(--vyro-line)}
+.contact-hint{background:var(--vyro-surface2);border-color:#2A2A2A;color:var(--vyro-muted)}
+
+/* ---------- footer ---------- */
+.site-footer{background:#070707;border-top:1px solid #1A1A1A;color:#8A8A8A}
+.footer-brand strong{color:#fff;letter-spacing:2.6px;font-size:18px;font-weight:900}
+.footer-brand span{color:#8A8A8A}
+.footer-links a{color:#CFCFCF}
+.footer-links a:hover{color:var(--vyro-lime)}
+.footer-bottom{border-top-color:#1A1A1A;color:#6E6E6E}
+
+/* ---------- mobile bar ---------- */
+.mobile-bar{background:rgba(11,11,11,.97);border-top:1px solid #232323;box-shadow:0 -8px 24px rgba(0,0,0,.5)}
+.mobile-bar a{background:#1A1A1A;color:#fff;border:1px solid #2A2A2A}
+.mobile-bar a.wa{background:var(--vyro-lime);color:#0B0B0B;border-color:var(--vyro-lime)}
+.mobile-bar a.wa:hover{background:var(--vyro-lime-hi)}
+
+/* ---------- inner pages ---------- */
+.page-hero{background:
+  radial-gradient(760px 400px at 88% -30%, rgba(155,224,24,.16), rgba(155,224,24,0) 62%),
+  #0B0B0B;border-bottom:1px solid var(--vyro-line)}
+.page-hero-sub{color:var(--vyro-muted)}
+.site-card-shot{background:#0B0B0B;border-bottom-color:var(--vyro-line)}
+
+@media (min-width:980px){
+  .section{padding-block:104px}
+  .hero-inner{padding-block:88px 92px}
+}
+
+/* ---------- hero buttons: صف واحد على الموبايل ---------- */
+.hero-actions .btn svg{flex:none}
+@media (max-width:639px){
+  .hero-actions{gap:10px}
+  .hero-actions .btn{flex:1 1 46%;padding:13px 12px;font-size:15px;white-space:nowrap;gap:7px}
+}
